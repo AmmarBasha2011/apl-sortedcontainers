@@ -1,0 +1,21 @@
+{
+  "name": "sortedcontainers",
+  "version": "1.0.0",
+  "title": "مكتبة sortedcontainers للغة APL",
+  "description": "كلمات عربية للغة APL تلف sortedcontainers, sortedcontainers.sorteddict, sortedcontainers.sortedlist, sortedcontainers.sortedset.",
+  "entry": "sortedcontainers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sortedcontainers",
+    "sortedcontainers.sorteddict",
+    "sortedcontainers.sortedlist",
+    "sortedcontainers.sortedset"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sortedcontainers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sortedcontainers"
+}
