@@ -104,4 +104,6 @@ pip install sortedcontainers sortedcontainers.sorteddict sortedcontainers.sorted
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي sortedcontainers، sortedcontainers.sorteddict، sortedcontainers.sortedlist، sortedcontainers.sortedset، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
