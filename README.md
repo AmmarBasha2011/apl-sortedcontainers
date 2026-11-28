@@ -1,6 +1,6 @@
 # مكتبة sortedcontainers للغة APL
 
-كلمات عربية للغة APL تلف sortedcontainers, sortedcontainers.sorteddict, sortedcontainers.sortedlist, sortedcontainers.sortedset.
+كلمات عربية للغة APL تلف sortedcontainers.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها sortedcontainers، sortedcontainers.sorteddict، sortedcontainers.sortedlist، sortedcontainers.sortedset، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها sortedcontainers، فلازم تكون متسطبة:
 
 ```
-pip install sortedcontainers sortedcontainers.sorteddict sortedcontainers.sortedlist sortedcontainers.sortedset
+pip install sortedcontainers
 ```
 
 ## الكلمات اللي بتضيفها
@@ -106,4 +106,4 @@ pip install sortedcontainers sortedcontainers.sorteddict sortedcontainers.sorted
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي sortedcontainers، sortedcontainers.sorteddict، sortedcontainers.sortedlist، sortedcontainers.sortedset، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي sortedcontainers، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
